@@ -1,0 +1,5 @@
+streamlit
+boto3
+google-genai
+python-dotenv
+pandas
